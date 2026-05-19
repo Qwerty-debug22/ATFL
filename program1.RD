@@ -1,5 +1,5 @@
 READ
-READ
+READ1
 SUB
 JUMP.EQ.0. L1
 PRINT "not equal"
